@@ -1,0 +1,45 @@
+=== Cinemas within 3.0 mi of Los Angeles, CA 90048 ===
+#   Distance  Cinema                              Address                                          
+--  --------  ----------------------------------  -------------------------------------------------
+1   0.67 mi   Ahrya Fine Arts Cinema              8556 Wilshire Boulevard Beverly Hills CA 90211   
+2   0.79 mi   AMC The Grove 14                    -                                                
+3   0.82 mi   The Cinefamily                      611 North Fairfax Avenue 90036                   
+4   0.97 mi   Ted Mann Theater                    -                                                
+5   0.98 mi   Samuel Goldwyn Theater              8949 Wilshire Boulevard Beverly Hills CA 90212   
+6   1.08 mi   Lumiere Cinema at the Music Hall 3  9036 Wilshire Boulevard Beverly Hills CA 90211   
+7   1.51 mi   New Beverly Cinema                  7165 Beverly Boulevard Los Angeles CA 90036      
+8   1.68 mi   Landmark Theatres Sunset            8000 West Sunset Boulevard Los Angeles CA 90046  
+9   1.73 mi   DGA Theater Complex                 7920 West Sunset Boulevard 90046                 
+10  2.64 mi   El Capitan Theatre                  6838 Hollywood Boulevard Los Angeles CA 90028    
+11  2.64 mi   TCL Chinese Theatre                 6925 Hollywood Boulevard Hollywood CA 90028      
+12  2.67 mi   TCL Chinese 6 Theatre               -                                                
+13  2.76 mi   Egyptian Theater                    6712 Hollywood Boulevard Los Angeles CA 90028    
+14  2.86 mi   Arena Cinelounge Hollywood          6464 Sunset Boulevard Los Angeles CA 90028       
+15  2.86 mi   Darryl F. Zanuck Theater 226        -                                                
+16  2.87 mi   Dreamscape Immersive                10250 Santa Monica Boulevard Los Angeles CA 90067
+17  2.87 mi   William Fox Theater 23              -                                                
+18  2.89 mi   Little Theater 2                    -                                                
+19  2.89 mi   AMC Century City 15                 10250 Santa Monica Boulevard Los Angeles CA 90067
+20  2.91 mi   Netflix Tudum Theater               -                                                
+
+=== Movies playing in this area on 2026-04-22 ===
+#   Title                                   IMDb  RT   Runtime  Genre                         Poster                                                                                                                                 
+--  --------------------------------------  ----  ---  -------  ----------------------------  ---------------------------------------------------------------------------------------------------------------------------------------
+1   Sinners                                 7.5   97%  137 min  Action, Drama, Horror         https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg 
+2   One Battle After Another                7.7   94%  161 min  Action, Crime, Drama          https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg
+3   Sirāt                                   7.0   90%  114 min  Action, Adventure, Drama      https://m.media-amazon.com/images/M/MV5BNzA1OTkyN2MtMGZjYy00NTcxLTg4Y2ItZjc4NjM2NmQzMzdjXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg 
+4   All the Empty Rooms                     9.2   92%  34 min   Documentary, Short            https://m.media-amazon.com/images/M/MV5BMDExYmE3ZDgtMDhmYy00OTQ1LWI5OTktMzJkOTIwNzc0MDBkXkEyXkFqcGc@._V1_SX300.jpg                     
+5   Marty Supreme                           7.7   93%  149 min  Drama, Sport                  https://m.media-amazon.com/images/M/MV5BZTRhYjI1MTItMWYwMi00MjY5LWI1OTktMzQwNzA3MWJlN2QyXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg
+6   Bugonia                                 7.4   87%  118 min  Comedy, Crime, Sci-Fi         https://m.media-amazon.com/images/M/MV5BNzIzNWQxMjEtZmQ3MS00OTk2LWFlZjktZDUyYWRkM2M3NWVlXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg 
+7   Weapons                                 7.4   93%  128 min  Horror, Mystery               https://m.media-amazon.com/images/M/MV5BNTBhNWJjZWItYzY3NS00M2NkLThmOWYtYTlmNzBmN2UxZWFjXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg
+8   Undertone                               6.1   73%  94 min   Horror, Sci-Fi, Thriller      https://m.media-amazon.com/images/M/MV5BZDY1YzI5NWUtYTdmYi00N2YyLWJmOWMtYWZiZTY5NTE0MjIxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg 
+9   Miraculous World, Tokyo: Stellar Force  N/A   N/A  60 min   Animation, Action, Adventure  https://m.media-amazon.com/images/M/MV5BOTMzNDdlM2EtYjQxMC00ZDdjLTg3YTktNzAzZDA4ZWIxMGRmXkEyXkFqcGc@._V1_SX300.jpg                     
+10  Outcome                                 4.6   N/A  83 min   Comedy, Crime, Drama          https://m.media-amazon.com/images/M/MV5BMzFmMWExMmMtZmYwZi00ZDIyLTlhYTUtZmM3ZTBlZWNjOWY4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg 
+11  They Will Kill You                      6.5   N/A  94 min   Action, Comedy, Horror        https://m.media-amazon.com/images/M/MV5BYjg5ZjQ0ZGQtMmY1NS00NTgyLTlkZWYtMDhlNzE3ZGY5ZDdmXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg
+12  A Big Bold Beautiful Journey            6.2   37%  109 min  Drama, Fantasy, Romance       https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@._V1_SX300.jpg                     
+13  The Mastermind                          6.3   90%  110 min  Crime                         https://m.media-amazon.com/images/M/MV5BYmEzYzMwZDUtMjdiYi00YmRlLWJiNjYtYzY2N2E3ZWZjOTcxXkEyXkFqcGc@._V1_SX300.jpg                     
+14  If I Had Legs I'd Kick You              6.6   92%  113 min  Drama, Thriller               https://m.media-amazon.com/images/M/MV5BMGRlMjIzMDctNzNkMS00MzEwLTlhZWEtM2FjYmE1ZmFjMzZlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg 
+15  Balls Up                                5.4   N/A  93 min   Comedy                        https://m.media-amazon.com/images/M/MV5BMDQ1ZDA1ZGYtMmE4Zi00YTJkLWFiYzYtODMyMTkyMzQ2OWJjXkEyXkFqcGdeQXVyMjAxMjEzNzU@._V1_SX300.jpg     
+16  Shelter                                 6.1   N/A  107 min  Action, Thriller              https://m.media-amazon.com/images/M/MV5BMzI2ODY3MzQtYzllNy00YWM1LWExZTgtOGIwNjk2MmE2MmY2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg 
+
+Note: Per-cinema showtimes are not available via free APIs in 2026. The 'Movies' table reflects what Google reports as currently playing in this metro area; assume any of the listed cinemas may show any of these titles. Check the cinema's own site for exact times.

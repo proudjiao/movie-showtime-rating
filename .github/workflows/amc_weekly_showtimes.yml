@@ -1,0 +1,72 @@
+name: AMC Weekly Showtimes Email
+
+on:
+  schedule:
+    # GitHub Actions uses UTC. 16:00 UTC is 9am Pacific during daylight saving time.
+    - cron: "0 16 * * 3"
+  workflow_dispatch:
+    inputs:
+      zip:
+        description: "ZIP code to search near"
+        required: false
+        default: "90048"
+      radius:
+        description: "Search radius in miles"
+        required: false
+        default: "5"
+      days:
+        description: "Number of upcoming days to include"
+        required: false
+        default: "7"
+      send_email:
+        description: "Send the email after generating the report"
+        required: false
+        type: choice
+        options:
+          - "true"
+          - "false"
+        default: "false"
+
+jobs:
+  build_and_email:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build AMC weekly email
+        env:
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          SEND_EMAIL: ${{ github.event_name == 'schedule' && 'true' || github.event.inputs.send_email || 'false' }}
+          EMAIL_TO: jiaoao018325@gmail.com
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          python amc_weekly_email.py \
+            --zip "${{ github.event.inputs.zip || '90048' }}" \
+            --radius "${{ github.event.inputs.radius || '5' }}" \
+            --days "${{ github.event.inputs.days || '7' }}" \
+            --output data/amc_weekly_showtimes.json \
+            --html-preview data/amc_weekly_email.html
+
+      - name: Upload AMC report artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: amc-weekly-showtimes
+          path: |
+            data/amc_weekly_showtimes.json
+            data/amc_weekly_email.html
