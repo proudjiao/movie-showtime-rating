@@ -650,7 +650,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--zip", default=os.getenv("AMC_ZIP", "90048"))
     parser.add_argument("--radius", type=float, default=float(os.getenv("AMC_RADIUS", "5")))
     parser.add_argument("--date", default=os.getenv("AMC_START_DATE", "today"))
-    parser.add_argument("--days", type=int, default=int(os.getenv("AMC_DAYS", "7")))
+    parser.add_argument("--days", type=int, default=int(os.getenv("AMC_DAYS", "14")))
     parser.add_argument("--output", default=os.getenv("AMC_OUTPUT", DEFAULT_OUTPUT))
     parser.add_argument("--html-preview", default=os.getenv("AMC_HTML_PREVIEW", DEFAULT_HTML_PREVIEW))
     parser.add_argument("--send-email", action="store_true", default=os.getenv("SEND_EMAIL", "").lower() in {"1", "true", "yes"})

@@ -17,7 +17,7 @@ on:
       days:
         description: "Number of upcoming days to include"
         required: false
-        default: "7"
+        default: "14"
       send_email:
         description: "Send the email after generating the report"
         required: false
@@ -59,7 +59,7 @@ jobs:
           python amc_weekly_email.py \
             --zip "${{ github.event.inputs.zip || '90048' }}" \
             --radius "${{ github.event.inputs.radius || '5' }}" \
-            --days "${{ github.event.inputs.days || '7' }}" \
+            --days "${{ github.event.inputs.days || '14' }}" \
             --output data/amc_weekly_showtimes.json \
             --html-preview data/amc_weekly_email.html
 
